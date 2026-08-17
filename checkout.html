@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>إتمام الطلب | Amr Store</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@500;800;900&family=Cairo:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- الهيدر -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">AMR<span>STORE</span></a>
+      <a href="index.html" class="btn btn-small btn-outline">رجوع للمتجر</a>
+    </div>
+  </header>
+
+  <!-- فورم الأوردر -->
+  <section class="checkout">
+    <div class="container checkout-inner">
+
+      <h1 class="section-title">أكمل بيانات طلبك</h1>
+      <p class="checkout-sub">املا البيانات تحت، وهنجهزلك رسالة جاهزة تبعتها على الواتساب في ضغطة واحدة.</p>
+
+      <form id="orderForm" class="order-form">
+
+        <div class="field">
+          <label for="name">الاسم بالكامل</label>
+          <input type="text" id="name" name="name" placeholder="مثال: أحمد محمد" required>
+        </div>
+
+        <div class="field">
+          <label for="phone">رقم الموبايل</label>
+          <input type="tel" id="phone" name="phone" placeholder="01xxxxxxxxx" required>
+        </div>
+
+        <div class="field">
+          <label for="address">العنوان بالتفصيل</label>
+          <input type="text" id="address" name="address" placeholder="المحافظة، المركز/الحي، الشارع" required>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="product">الموديل</label>
+            <select id="product" name="product" required>
+              <option value="موديل ستريت">موديل ستريت — 450 جنيه</option>
+              <option value="موديل رنر">موديل رنر — 520 جنيه</option>
+              <option value="موديل كلاسيك">موديل كلاسيك — 399 جنيه</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="size">المقاس</label>
+            <select id="size" name="size" required>
+              <option value="">اختار المقاس</option>
+              <option value="39">39</option>
+              <option value="40">40</option>
+              <option value="41">41</option>
+              <option value="42">42</option>
+              <option value="43">43</option>
+              <option value="44">44</option>
+              <option value="45">45</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="color">اللون المفضل</label>
+            <input type="text" id="color" name="color" placeholder="مثال: أسود / أبيض">
+          </div>
+
+          <div class="field">
+            <label for="qty">العدد</label>
+            <input type="number" id="qty" name="qty" min="1" value="1" required>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="notes">ملاحظات إضافية (اختياري)</label>
+          <textarea id="notes" name="notes" rows="3" placeholder="أي تفاصيل تانية عايز تقولهالنا"></textarea>
+        </div>
+
+        <p id="formError" class="form-error" hidden>من فضلك املا كل الحقول المطلوبة.</p>
+
+        <button type="submit" class="btn btn-whatsapp btn-full">تأكيد الطلب وإرساله على واتساب</button>
+      </form>
+
+    </div>
+  </section>
+
+  <!-- الفوتر -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="logo footer-logo">AMR<span>STORE</span></div>
+      <p class="footer-text">تابعنا عشان توصلك أحدث الموديلات والعروض أول بأول.</p>
+
+      <div class="social">
+        <a href="https://instagram.com/amrstore" target="_blank" rel="noopener" aria-label="انستجرام">
+          <svg viewBox="0 0 24 24"><path d="M12 2c2.7 0 3.06.01 4.12.06 1.06.05 1.79.22 2.43.47.66.26 1.22.6 1.77 1.15.55.55.9 1.11 1.15 1.77.25.64.42 1.37.47 2.43C21.99 8.94 22 9.3 22 12s-.01 3.06-.06 4.12c-.05 1.06-.22 1.79-.47 2.43a4.9 4.9 0 0 1-1.15 1.77 4.9 4.9 0 0 1-1.77 1.15c-.64.25-1.37.42-2.43.47C15.06 21.99 14.7 22 12 22s-3.06-.01-4.12-.06c-1.06-.05-1.79-.22-2.43-.47a4.9 4.9 0 0 1-1.77-1.15 4.9 4.9 0 0 1-1.15-1.77c-.25-.64-.42-1.37-.47-2.43C2.01 15.06 2 14.7 2 12s.01-3.06.06-4.12c.05-1.06.22-1.79.47-2.43.26-.66.6-1.22 1.15-1.77a4.9 4.9 0 0 1 1.77-1.15c.64-.25 1.37-.42 2.43-.47C8.94 2.01 9.3 2 12 2zm0 5a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2A3.2 3.2 0 1 1 12 8.8a3.2 3.2 0 0 1 0 6.4zm5.4-8.4a1.2 1.2 0 1 1 0-2.4 1.2 1.2 0 0 1 0 2.4z"/></svg>
+        </a>
+        <a href="https://facebook.com/amrstore" target="_blank" rel="noopener" aria-label="فيسبوك">
+          <svg viewBox="0 0 24 24"><path d="M13.5 21v-7.6h2.6l.4-3H13.5V8.4c0-.87.24-1.46 1.5-1.46h1.6V4.24C16.3 4.17 15.3 4 14.15 4c-2.4 0-4.05 1.47-4.05 4.16v2.24H7.5v3h2.6V21h3.4z"/></svg>
+        </a>
+        <a href="https://wa.me/201515996048" target="_blank" rel="noopener" aria-label="واتساب">
+          <svg viewBox="0 0 24 24"><path d="M12.02 2C6.5 2 2.03 6.47 2.03 12c0 1.77.46 3.44 1.27 4.9L2 22l5.24-1.27A9.95 9.95 0 0 0 12.02 22C17.55 22 22 17.53 22 12S17.55 2 12.02 2zm5.87 14.3c-.25.7-1.44 1.34-1.99 1.4-.51.06-1.15.09-1.86-.12-.43-.13-.98-.31-1.68-.6-2.96-1.28-4.9-4.24-5.04-4.44-.15-.2-1.2-1.6-1.2-3.06 0-1.46.77-2.17 1.04-2.47.27-.3.6-.37.8-.37.2 0 .4 0 .58.01.19.01.44-.07.68.53.25.6.86 2.06.93 2.21.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.18-.3.4-.44.53-.15.15-.3.3-.13.6.17.3.76 1.26 1.63 2.04 1.12 1 2.06 1.31 2.36 1.46.3.15.48.13.65-.08.18-.2.75-.87.95-1.17.2-.3.4-.25.65-.15.27.1 1.7.8 1.99.95.3.15.49.22.56.35.07.13.07.75-.18 1.44z"/></svg>
+        </a>
+      </div>
+
+      <p class="copyright">© 2026 Amr Store — كل الحقوق محفوظة</p>
+    </div>
+  </footer>
+
+  <script>
+    // رقم الواتساب بتاع المتجر (بصيغة دولية بدون + أو أصفار زيادة)
+    const STORE_WHATSAPP = "201515996048";
+
+    // لو جاي من كارت منتج معين، نحدد نفس الموديل في القايمة تلقائيًا
+    const params = new URLSearchParams(window.location.search);
+    const preselected = params.get("product");
+    if (preselected) {
+      const productSelect = document.getElementById("product");
+      for (const opt of productSelect.options) {
+        if (opt.value === preselected) {
+          productSelect.value = preselected;
+          break;
+        }
+      }
+    }
+
+    document.getElementById("orderForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+
+      const name = document.getElementById("name").value.trim();
+      const phone = document.getElementById("phone").value.trim();
+      const address = document.getElementById("address").value.trim();
+      const product = document.getElementById("product").value;
+      const size = document.getElementById("size").value;
+      const color = document.getElementById("color").value.trim();
+      const qty = document.getElementById("qty").value;
+      const notes = document.getElementById("notes").value.trim();
+
+      const errorEl = document.getElementById("formError");
+
+      if (!name || !phone || !address || !product || !size || !qty) {
+        errorEl.hidden = false;
+        errorEl.scrollIntoView({ behavior: "smooth", block: "center" });
+        return;
+      }
+      errorEl.hidden = true;
+
+      let message = "طلب جديد من موقع Amr Store 👟\n\n";
+      message += "الاسم: " + name + "\n";
+      message += "الموبايل: " + phone + "\n";
+      message += "العنوان: " + address + "\n";
+      message += "الموديل: " + product + "\n";
+      message += "المقاس: " + size + "\n";
+      if (color) message += "اللون: " + color + "\n";
+      message += "العدد: " + qty + "\n";
+      if (notes) message += "ملاحظات: " + notes + "\n";
+
+      const url = "https://wa.me/" + STORE_WHATSAPP + "?text=" + encodeURIComponent(message);
+      window.location.href = url;
+    });
+  </script>
+
+</body>
+</html>
